@@ -1,0 +1,19 @@
+2026-05-21T22:15:11 [INFO] ============================================================
+2026-05-21T22:15:11 [INFO] Job started at 2026-05-21T16:45:11.589606+00:00
+2026-05-21T22:15:11 [INFO] Args -> input=data.csv | config=config.yaml | output=metrics.json | log=run.log
+2026-05-21T22:15:11 [INFO] ============================================================
+2026-05-21T22:15:11 [INFO] Loading config: config.yaml
+2026-05-21T22:15:11 [INFO] Config validated — version=v1 | seed=42 | window=5
+2026-05-21T22:15:11 [INFO] Loading dataset: data.csv
+2026-05-21T22:15:11 [INFO] Dataset loaded — 10000 rows, columns: ['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd']
+2026-05-21T22:15:11 [INFO] Computing rolling mean on 'close' with window=5
+2026-05-21T22:15:11 [INFO] Rolling mean computed — 9996 valid rows (4 warm-up rows excluded)
+2026-05-21T22:15:11 [INFO] Generating binary signal (1 if close > rolling_mean, else 0)
+2026-05-21T22:15:11 [INFO] Signal generated — first 10 values: [1, 1, 1, 1, 1, 1, 0, 0, 0, 0]
+2026-05-21T22:15:11 [INFO] --- Metrics Summary ---
+2026-05-21T22:15:11 [INFO]   rows_processed : 9996
+2026-05-21T22:15:11 [INFO]   signal_rate    : 0.4991
+2026-05-21T22:15:11 [INFO]   latency_ms     : 37 ms
+2026-05-21T22:15:11 [INFO] Metrics written to: metrics.json
+2026-05-21T22:15:11 [INFO] Job completed successfully at 2026-05-21T16:45:11.634495+00:00
+2026-05-21T22:15:11 [INFO] ============================================================
